@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABO_DATA - Home</title>
+
+    <link rel="stylesheet" href="CSS.css">
+</head>
+
+<body>
+
+    <!-- ========================= HEADER ========================= -->
+    <header class="header">
+        <!-- Menu Button -->
+        <button class="menu-button" id="menuButton" aria-label="Open Menu">☰</button>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="data.html">Data</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="reports.html">Reports</a>
+        </nav>
+
+        <!-- User Circle -->
+        <div class="user-circle" id="userCircle">
+
+        </div>
+    </header>
+
+    <!-- ========================= SIDEBAR ========================= -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>ABO_DATA</h2>
+            <button id="closeMenu">×</button>
+        </div>
+
+        <nav class="sidebar-navigation">
+            <a href="index.html">Home</a>
+            <a href="data.html">Data</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="reports.html">Reports</a>
+            <a href="about.html">About Us</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+
+        <button id="logoutButton" class="logout-button">Logout</button>
+    </aside>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ========================= MAIN CONTENT ========================= -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="small-title">ABO_DATA</p>
+                <h1>Welcome, <span id="displayName">Student</span></h1>
+                <p class="hero-text">Data Analytics & Analysis</p>
+
+                <div class="user-info">
+                    <span>ID:</span>
+                    <strong id="displayId">00000000</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================= CARDS SECTION ========================= -->
+        <section class="cards-section">
+            <h2>Explore ABO_DATA</h2>
+            <p class="section-description">Choose one of the sections below.</p>
+
+            <div class="cards-container">
+
+                <!-- Instagram Card -->
+                <article class="data-card">
+                    <div class="card-icon">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+                            alt="Instagram" style="width: 30px; height: 30px;">
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Visit our Instagram page for updates and visuals.</p>
+                    <a href="instagram.html" class="card-button">Explore</a>
+                </article>
+
+                <!-- Odoo Card -->
+                <article class="data-card">
+                    <div class="card-icon">
+                        <img src="image/odoo_logo.png" alt="Odoo" style="width: 30px; height: 30px;">
+                    </div>
+                    <h3>ABO_DATA - Odoo</h3>
+                    <p>Access ABO_DATA system through Odoo platform.</p>
+                    <a href="odoo.html" class="card-button">Explore</a>
+                </article>
+
+                <!-- Live Analytics Card -->
+                <article class="data-card">
+                    <div class="card-icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2936/2936799.png" alt="Analytics"
+                            style="width: 30px; height: 30px;">
+                    </div>
+                    <h3>Live Analytics</h3>
+                    <p>Real-time data analytics dashboard via ngrok.</p>
+                    <a href="analytics-live.html" class="card-button">Explore</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========================= FOOTER ========================= -->
+        <footer class="footer">
+            <p>© 2026 ABO_DATA | Data Analytics & Analysis</p>
+        </footer>
+
+        <script src="javascript.js"></script>
+</body>
+
+</html>

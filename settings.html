@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABO_DATA - Settings</title>
+
+    <link rel="stylesheet" href="CSS.css">
+
+</head>
+
+
+<body>
+
+
+    <header class="header">
+
+        <button class="menu-button" id="menuButton">
+            ☰
+        </button>
+
+
+        <nav class="navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="data.html">
+                Data
+            </a>
+
+            <a href="analytics.html">
+                Analytics
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+
+        <div class="user-circle" id="userCircle">
+
+        </div>
+
+    </header>
+
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+
+            <h2>
+                ABO_DATA
+            </h2>
+
+            <button id="closeMenu">
+                ×
+            </button>
+
+        </div>
+
+
+        <nav class="sidebar-navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="data.html">
+                Data
+            </a>
+
+            <a href="analytics.html">
+                Analytics
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="settings.html">
+                Settings
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <div class="overlay" id="overlay">
+    </div>
+
+
+    <main class="page-container">
+
+        <section class="page-header">
+
+            <p class="small-title">
+                ABO_DATA
+            </p>
+
+            <h1>
+                Settings
+            </h1>
+
+            <p>
+                Manage your account settings.
+            </p>
+
+        </section>
+
+
+        <section class="content-box">
+
+            <h2>
+                User Settings
+            </h2>
+
+
+            <div class="settings-group">
+
+                <label for="settingsName">
+                    Name
+                </label>
+
+                <input type="text" id="settingsName">
+
+            </div>
+
+
+            <div class="settings-group">
+
+                <label>
+                    ID
+                </label>
+
+                <input type="text" id="settingsId" readonly>
+
+            </div>
+
+
+            <div class="settings-group">
+
+                <label for="fontSize">
+                    Font Size
+                </label>
+
+                <select id="fontSize">
+
+                    <option value="normal">
+                        Normal
+                    </option>
+
+                    <option value="large">
+                        Large
+                    </option>
+
+                    <option value="small">
+                        Small
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <button class="save-button" id="saveSettings">
+
+                Save Settings
+
+            </button>
+
+
+            <p id="settingsMessage" class="success-message">
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Fixed Home Button -->
+
+    <a href="index.html" class="home-button" title="Back to Home">
+
+        ⌂
+
+    </a>
+
+
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>

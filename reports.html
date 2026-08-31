@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABO_DATA - Reports</title>
+
+    <link rel="stylesheet" href="CSS.css">
+
+</head>
+
+
+<body>
+
+
+    <header class="header">
+
+        <button class="menu-button" id="menuButton">
+            ☰
+        </button>
+
+
+        <nav class="navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="data.html">
+                Data
+            </a>
+
+            <a href="analytics.html">
+                Analytics
+            </a>
+
+            <a href="reports.html" class="active">
+                Reports
+            </a>
+
+        </nav>
+
+
+        <div class="user-circle" id="userCircle">
+
+        </div>
+
+    </header>
+
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+
+            <h2>
+                ABO_DATA
+            </h2>
+
+            <button id="closeMenu">
+                ×
+            </button>
+
+        </div>
+
+
+        <nav class="sidebar-navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="data.html">
+                Data
+            </a>
+
+            <a href="analytics.html">
+                Analytics
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="settings.html">
+                Settings
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <div class="overlay" id="overlay">
+    </div>
+
+
+    <main class="page-container">
+
+        <section class="page-header">
+
+            <p class="small-title">
+                ABO_DATA
+            </p>
+
+            <h1>
+                Reports
+            </h1>
+
+            <p>
+                View useful reports and results.
+            </p>
+
+        </section>
+
+
+        <section class="content-box">
+
+            <h2>
+                Reports
+            </h2>
+
+            <p>
+                Reports provide a clear summary
+                of important information.
+            </p>
+
+
+            <div class="report-list">
+
+                <div class="report-item">
+
+                    <div>
+                        <strong>
+                            Student Performance Report
+                        </strong>
+
+                        <p>
+                            Overview of student performance.
+                        </p>
+                    </div>
+
+                    <button onclick="showReportMessage()">
+                        View
+                    </button>
+
+                </div>
+
+
+                <div class="report-item">
+
+                    <div>
+                        <strong>
+                            Data Analysis Report
+                        </strong>
+
+                        <p>
+                            Summary of analyzed data.
+                        </p>
+                    </div>
+
+                    <button onclick="showReportMessage()">
+                        View
+                    </button>
+
+                </div>
+
+
+                <p id="reportMessage"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Fixed Home Button -->
+
+    <a href="index.html" class="home-button" title="Back to Home">
+
+        ⌂
+
+    </a>
+
+
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>

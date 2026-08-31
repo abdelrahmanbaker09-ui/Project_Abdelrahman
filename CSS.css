@@ -1,0 +1,852 @@
+/* =========================================
+   GENERAL SETTINGS
+========================================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+/* =========================================
+   WELCOME PAGE
+========================================= */
+.welcome-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f6f9;
+}
+
+.welcome-container {
+    width: 100%;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.welcome-box {
+    width: 450px;
+    max-width: 100%;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+
+.logo-circle {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #111;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    overflow: hidden;
+    /* يضمن قص الصورة الزائدة إذا أضفت صورة داخل الدائرة */
+}
+
+.welcome-box h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.welcome-text {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   FORM
+========================================= */
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #111;
+}
+
+.main-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #111;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-button:hover {
+    background-color: #333;
+}
+
+.error-message {
+    color: #d63031;
+    font-size: 14px;
+    min-height: 20px;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+.header {
+    height: 70px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu-button {
+    width: 45px;
+    height: 45px;
+    border: none;
+    background-color: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.navigation {
+    display: flex;
+    gap: 50px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.navigation a:hover {
+    color: #777;
+}
+
+.navigation a.active {
+    border-bottom: 3px solid #111;
+}
+
+.user-circle {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #111;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    overflow: hidden;
+    /* يضمن قص الصورة الزائدة إذا أضفت صورة داخل الدائرة */
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 300px;
+    height: 100vh;
+    background-color: white;
+    z-index: 300;
+    padding: 25px;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.15);
+    transition: left 0.3s ease;
+}
+
+.sidebar.open {
+    left: 0;
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+.sidebar-header h2 {
+    margin: 0;
+}
+
+.sidebar-header button {
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.sidebar-navigation {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+}
+
+.sidebar-navigation a {
+    padding: 15px;
+    text-decoration: none;
+    color: #222;
+    border-radius: 6px;
+}
+
+.sidebar-navigation a:hover {
+    background-color: #f1f1f1;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 7px;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+}
+
+/* =========================================
+   OVERLAY
+========================================= */
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 200;
+}
+
+.overlay.show {
+    display: block;
+}
+
+/* =========================================
+   HERO
+========================================= */
+.hero {
+    min-height: 430px;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.small-title {
+    font-size: 15px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    color: #777;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    font-weight: bold;
+}
+
+.hero-text {
+    font-size: 22px;
+    color: #666;
+}
+
+.user-info {
+    display: inline-flex;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #f7f7f7;
+}
+
+/* =========================================
+   CARDS
+========================================= */
+.cards-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+.cards-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.data-card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 320px;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s ease;
+}
+
+.data-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.data-card h3 {
+    font-size: 22px;
+}
+
+.data-card p {
+    color: #666;
+    line-height: 1.6;
+    min-height: 55px;
+}
+
+.card-button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    background-color: #111;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card-button:hover {
+    background-color: #444;
+}
+
+/* =========================================
+   MESSAGE
+========================================= */
+.message-section {
+    text-align: center;
+    padding: 10px 20px 50px;
+    color: #555;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.footer {
+    padding: 25px;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+@media (max-width: 800px) {
+    .navigation {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards-container {
+        gap: 20px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+@media (max-width: 600px) {
+    .header {
+        padding: 0 15px;
+    }
+
+    .navigation {
+        display: none;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .data-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .welcome-box {
+        padding: 30px 20px;
+    }
+
+}
+
+/* =========================================
+   INTERNAL PAGES
+========================================= */
+
+.page-container {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 60px 25px;
+
+    min-height: calc(100vh - 70px);
+}
+
+
+.page-header {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+.page-header h1 {
+    font-size: 42px;
+
+    margin: 10px 0;
+}
+
+
+.page-header p {
+    color: #666;
+
+    font-size: 18px;
+}
+
+
+.content-box {
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    border: 1px solid #ddd;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+
+    margin-bottom: 30px;
+}
+
+
+.content-box h2 {
+    margin-top: 0;
+
+    margin-bottom: 15px;
+}
+
+
+.content-box p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   DATA
+========================================= */
+
+.data-example {
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-top: 30px;
+}
+
+
+.data-example>div {
+    flex: 1;
+
+    min-width: 200px;
+
+    padding: 25px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 12px;
+
+    background-color: #f8f8f8;
+}
+
+
+/* =========================================
+   ANALYTICS
+========================================= */
+
+.analytics-box {
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-top: 30px;
+}
+
+
+.stat-box {
+    flex: 1;
+
+    min-width: 180px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    border: 1px solid #ddd;
+
+    border-radius: 12px;
+}
+
+
+.stat-box h3 {
+    margin-bottom: 15px;
+}
+
+
+.stat-box strong {
+    font-size: 32px;
+}
+
+
+/* =========================================
+   REPORTS
+========================================= */
+
+.report-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+}
+
+
+.report-item p {
+    margin-bottom: 0;
+}
+
+
+.report-item button {
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 20px;
+
+    background-color: #111;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+.report-item button:hover {
+    background-color: #444;
+}
+
+
+#reportMessage {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about-list {
+    line-height: 2;
+
+    color: #555;
+}
+
+
+/* =========================================
+   SETTINGS
+========================================= */
+
+.settings-group {
+    margin-bottom: 20px;
+}
+
+
+.settings-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+
+.settings-group input,
+.settings-group select {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+
+.settings-group input:focus,
+.settings-group select:focus {
+    outline: none;
+
+    border-color: #111;
+}
+
+
+.save-button {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #111;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.save-button:hover {
+    background-color: #444;
+}
+
+
+.success-message {
+    text-align: center;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   FIXED HOME BUTTON
+========================================= */
+
+.home-button {
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 50%;
+
+    background-color: white;
+
+    border: 3px solid #111;
+
+    color: #111;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+    z-index: 150;
+}
+
+
+.home-button:hover {
+    background-color: #111;
+
+    color: white;
+}
+
+
+/* =========================================
+   MOBILE INTERNAL PAGES
+========================================= */
+
+@media (max-width: 600px) {
+
+    .page-container {
+        padding: 40px 15px;
+    }
+
+
+    .page-header h1 {
+        font-size: 34px;
+    }
+
+
+    .content-box {
+        padding: 25px 20px;
+    }
+
+
+    .data-example {
+        flex-direction: column;
+    }
+
+
+    .analytics-box {
+        flex-direction: column;
+    }
+
+
+    .report-item {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        text-align: center;
+    }
+
+
+    .home-button {
+        width: 55px;
+
+        height: 55px;
+
+        right: 20px;
+
+        bottom: 20px;
+
+        font-size: 27px;
+    }
+
+}
